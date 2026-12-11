@@ -1,0 +1,22 @@
+services:
+  stvoice-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - stvoice_node_modules:/workspace/node_modules
+    ports:
+      - "127.0.0.1:5173:5173"
+    environment:
+      STVOICE_USE_POLLING: "1"
+      # Set DATABASE_URL in .env when a direct PostgreSQL connection is needed.
+      DATABASE_URL: ${DATABASE_URL:-}
+    stdin_open: true
+    tty: true
+    init: true
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
+
+volumes:
+  stvoice_node_modules:

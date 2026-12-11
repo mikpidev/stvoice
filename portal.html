@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="es" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>STVoice Alpha</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles.css"></head><body>
+
+<section class="view on" id="v-land">
+<div class="nav"><div class="brand"><span class="logo"></span>STVoice <span class="badge">Alpha</span></div><div class="tools"><span class="lang"></span><button class="btn" data-go="auth" data-t="login"></button></div></div>
+<div class="hero"><div><span class="badge" data-t="early"></span>
+<h1 data-t="h1"></h1><p data-t="sub"></p>
+<div class="cta"><button class="btn pri" data-go="auth" data-t="start"></button><button class="btn" data-go="auth" data-t="req"></button><button class="btn" data-go="app" data-t="demo"></button></div>
+<small style="color:var(--mu)" data-t="alpha"></small></div>
+<div class="orbit"><i></i><i></i><i></i><span class="logo"></span></div></div>
+<div class="feats" id="feats"></div></section>
+
+<section class="view auth" id="v-auth"><div class="panel">
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="brand"><span class="logo"></span>STVoice</div><span class="badge">Alpha</span></div>
+<h2 data-t="welcome"></h2><p style="color:var(--mu)" data-t="authsub"></p>
+<input placeholder="you@company.com" aria-label="Email"><input type="password" placeholder="••••••••" aria-label="Password">
+<button class="btn pri" data-go="app" data-t="signin"></button><button class="btn" data-go="app" data-t="sso"></button>
+<div style="display:flex;justify-content:space-between;align-items:center"><small style="color:var(--mu)">Supabase Auth</small><span class="lang"></span></div>
+<button class="btn sm" data-go="land" style="border:0;color:var(--mu)" data-t="back"></button></div></section>
+
+<section class="view" id="v-app"><div class="app"><aside id="side"></aside>
+<div><div class="top"><h2 id="title"></h2><input data-p="search" aria-label="Search"><button class="btn sm" data-toast="notif" aria-label="Notifications">🔔</button><span class="lang"></span><span class="badge">Alpha</span><span class="av">MR</span></div>
+<main id="main"></main></div></div></section>
+<div class="bot"><div class="say" id="say" role="status"></div><button class="mascot" id="bot" aria-label="STVoice assistant"><i></i><i></i><span></span></button></div>
+<div class="toast" id="toast"></div>
+
+<script type="module" src="/src/main.js"></script></body></html>
+
